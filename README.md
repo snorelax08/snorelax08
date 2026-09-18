@@ -92,14 +92,13 @@ Exploring deep learning, computer vision, and data analysis to build intelligent
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=snorelax08&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)
+<img src="https://github-readme-stats.vercel.app/api?username=snorelax08&theme=tokyonight&show_icons=true&count_private=true&v=1" />
 
-![Streak Stats](https://nirzak-streak-stats.vercel.app/?user=snorelax08&theme=tokyonight&hide_border=false)
+<img src="https://streak-stats.demolab.com?user=snorelax08&theme=tokyonight&v=1" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=snorelax08&theme=tokyonight&hide_border=false&layout=compact)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snorelax08&theme=tokyonight&layout=compact&v=1" />
 
 </div>
-
 ---
 
 ## 🌐 Let's Connect!
