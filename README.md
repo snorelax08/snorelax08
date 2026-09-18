@@ -92,11 +92,13 @@ Exploring deep learning, computer vision, and data analysis to build intelligent
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=snorelax08&theme=tokyonight&show_icons=true&count_private=true&v=1" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=snorelax08&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&v=1" />
 
-<img src="https://streak-stats.demolab.com?user=snorelax08&theme=tokyonight&v=1" />
+<img width="48%" src="https://streak-stats.demolab.com?user=snorelax08&theme=tokyonight&hide_border=true&background=0D1117&ring=3FFFD0&fire=3FFFD0&currStreakLabel=3FFFD0&v=1" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snorelax08&theme=tokyonight&layout=compact&v=1" />
+<br/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snorelax08&theme=tokyonight&layout=compact&hide_border=true&v=1" />
 
 </div>
 ---
