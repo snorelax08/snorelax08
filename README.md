@@ -31,7 +31,7 @@
 </p>
 
 <p>
-<a href="https://github.com/snorelax08/Pawnder"><img src="./assets/pawnder.svg" width="32.5%" alt="Pawnder pet adoption app"></a> <a href="https://github.com/snorelax08/Cinematic-Critter"><img src="./assets/critter.svg" width="32.5%" alt="Hand-tracked 3D critter"></a> <a href="https://github.com/snorelax08/Hotel-Service-Project"><img src="./assets/hotel.svg" width="32.5%" alt="Hotel booking microservices"></a>
+<a href="https://github.com/snorelax08/AGNITRA"><img src="./assets/agnitra.svg" width="32.5%" alt="AGNITRA wildfire prediction, team project"></a> <a href="https://github.com/snorelax08/Gesture---DUO"><img src="./assets/gesture.svg" width="32.5%" alt="Gesture DUO, team project"></a> <a href="https://github.com/snorelax08/Deepfake-Detection"><img src="./assets/deepfake.svg" width="32.5%" alt="Deepfake Detection, team project"></a>
 </p>
 
 <p>
